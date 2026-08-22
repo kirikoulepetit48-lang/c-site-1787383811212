@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viral AI - Deviens Viral</title>
+<style>
+body { background: #0a0a0a; color: white; font-family: Arial; padding: 15px; text-align: center; }
+h1 { background: linear-gradient(90deg, #a855f7, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 28px; }
+.outil { background: #111; padding: 20px; margin: 20px 0; border-radius: 20px; border: 1px solid #333; text-align: left; }
+.outil h2 { color: #a855f7; }
+input, button { padding: 14px; border-radius: 12px; border: none; width: 100%; margin: 10px 0; font-size: 16px; box-sizing: border-box; }
+button { background: linear-gradient(90deg, #a855f7, #ec4899); color: white; font-weight: bold; cursor: pointer; }
+.resultat { background: #1a1a1a; padding: 15px; margin-top: 15px; border-radius: 12px; white-space: pre-line; border-left: 3px solid #ec4899; }
+</style>
+</head>
+<body>
+
+<h1>🚀 Viral AI</h1>
+<p>L’IA qui analyse et fait exploser ton compte TikTok</p>
+
+<!-- 1. ANALYSE COMPTE -->
+<div class="outil">
+  <h2>📊 1. Analyse ton Compte TikTok</h2>
+  <input type="text" id="nomCompte" placeholder="@tonpseudo ou ta niche">
+  <button onclick="analyserCompte()">Analyser le Compte</button>
+  <div id="resultatCompte" class="resultat"></div>
+</div>
+
+<!-- 2. CONSEILS VIRALITÉ -->
+<div class="outil">
+  <h2>⚡ 2. Conseils de Viralité</h2>
+  <input type="text" id="problemeViral" placeholder="Ex: J’ai peu de vues">
+  <button onclick="conseilsViral()">Obtenir des Conseils</button>
+  <div id="resultatViral" class="resultat"></div>
+</div>
+
+<!-- 3. IDÉES POUR NICHE -->
+<div class="outil">
+  <h2>💡 3. Génère des Idées pour ta Niche</h2>
+  <input type="text" id="nicheIdee" placeholder="Ex: beauté, cuisine, business">
+  <button onclick="genererIdees()">Générer 5 Idées</button>
+  <div id="resultatIdee" class="resultat"></div>
+</div>
+
+<!-- 4. IDÉE → SCRIPT -->
+<div class="outil">
+  <h2>🎬 4. Transforme Idée en Script Viral</h2>
+  <input type="text" id="ideeScript" placeholder="Colle ton idée ici">
+  <button onclick="genererScript()">Créer le Script</button>
+  <div id="resultatScript" class="resultat"></div>
+</div>
+
+<script>
+function analyserCompte() {
+  const n = document.getElementById('nomCompte').value;
+  document.getElementById('resultatCompte').innerText = `Analyse de ${n}:\n\n✅ Points forts: Tu postes régulièrement\n⚠️ À améliorer: Hooks pas assez puissants\n💡 Conseil: Poste entre 18h et 21h\n📈 Potentiel: +200% vues si tu changes 3 hooks`;
+}
+function conseilsViral() {
+  const p = document.getElementById('problemeViral').value;
+  document.getElementById('resultatViral').innerText = `Pour "${p}":\n\n1. HOOK: Commence par "Arrête de..." ou "Personne ne te dit..."\n2. RETENTION: Pose une question à 5s\n3. CTA: "Commente X si tu es d’accord"\n4. POSTE: 1 à 3 fois par jour`;
+}
+function genererIdees() {
+  const n = document.getElementById('nicheIdee').value;
+  document.getElementById('resultatIdee').innerText = `5 idées virales pour ${n}:\n\n1. 3 erreurs ${n} que tout le monde fait\n2. J’ai testé ${n} pendant 30 jours, voilà...\n3. Le secret ${n} que les pros cachent\n4. POV: Tu débutes en ${n}\n5. Astuce ${n} en 15 secondes chrono`;
+}
+function genererScript() {
+  const i = document.getElementById('ideeScript').value;
+  document.getElementById('resultatScript').innerText = `Script 15s pour: "${i}"\n\n[0-3s HOOK]: "Arrête de faire ça avec ${i}"\n[3-10s CORPS]: "Erreur 1: ... Erreur 2: ..."\n[10-15s CTA]: "Enregistre cette vidéo et abonne-toi pour la partie 2"`;
+}
+</script>
+
+</body>
+</html>
